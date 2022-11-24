@@ -1,6 +1,5 @@
 El equipo de desarrollo de esta app esta conformado por los siguientes integrantes
 
 * Gustavo Godoy
-* Alfredo Nuñez
-* Gabriel Peysa
-* Marcelo Peysa
+
+![MarcoScrum.PNG](https://planidear.com.ar/g24-aula2-gimnasio-g24/MarcoScrum.PNG)
