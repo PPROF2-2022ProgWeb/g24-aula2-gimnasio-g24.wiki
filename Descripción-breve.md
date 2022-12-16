@@ -1,4 +1,3 @@
-# Descripción breve
 En un principio la página web XXL Gym System fue pensada para implementación de turno y
 ejercicios atraves de la web.
 En la segunda etapa del año 2022 se concentró en el ecommerce de productos relacionados con el
